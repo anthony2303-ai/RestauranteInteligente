@@ -126,12 +126,21 @@
     <ClInclude Include="Bebida.h" />
     <ClInclude Include="Cliente.h" />
     <ClInclude Include="Comida.h" />
+    <ClInclude Include="ConChocolate.h" />
+    <ClInclude Include="Controlador.h" />
     <ClInclude Include="DescuentoAdultoMayor.h" />
     <ClInclude Include="DescuentoEstudiante.h" />
+    <ClInclude Include="ExceptionArchivoNoEncontrado.h" />
+    <ClInclude Include="ExceptionEntradaInvalida.h" />
+    <ClInclude Include="ExceptionPagoInsuficiente.h" />
+    <ClInclude Include="ExceptionPedidoVacio.h" />
+    <ClInclude Include="ExceptionRestaurante.h" />
     <ClInclude Include="ExtraQueso.h" />
+    <ClInclude Include="GestorArchivos.h" />
     <ClInclude Include="IDescuento.h" />
     <ClInclude Include="IProducto.h" />
     <ClInclude Include="MetodoPago.h" />
+    <ClInclude Include="Modelo.h" />
     <ClInclude Include="PagoEfectivo.h" />
     <ClInclude Include="PagoSinpe.h" />
     <ClInclude Include="PagoTarjeta.h" />
@@ -140,17 +149,24 @@
     <ClInclude Include="ProductoBase.h" />
     <ClInclude Include="ProductoDecorador.h" />
     <ClInclude Include="SinDescuento.h" />
+    <ClInclude Include="SinHielo.h" />
     <ClInclude Include="SinSal.h" />
+    <ClInclude Include="SistemaRestaurante.h" />
     <ClInclude Include="TamanoGrande.h" />
+    <ClInclude Include="Vista.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Bebida.cpp" />
     <ClCompile Include="Cliente.cpp" />
     <ClCompile Include="Comida.cpp" />
+    <ClCompile Include="ConChocolate.cpp" />
+    <ClCompile Include="Controlador.cpp" />
     <ClCompile Include="DescuentoAdultoMayor.cpp" />
     <ClCompile Include="DescuentoEstudiante.cpp" />
     <ClCompile Include="ExtraQueso.cpp" />
+    <ClCompile Include="GestorArchivos.cpp" />
     <ClCompile Include="mainSupremo.cpp" />
+    <ClCompile Include="Modelo.cpp" />
     <ClCompile Include="PagoEfectivo.cpp" />
     <ClCompile Include="PagoSinpe.cpp" />
     <ClCompile Include="PagoTarjeta.cpp" />
@@ -159,8 +175,11 @@
     <ClCompile Include="ProductoBase.cpp" />
     <ClCompile Include="ProductoDecorador.cpp" />
     <ClCompile Include="SinDescuento.cpp" />
+    <ClCompile Include="SinHielo.cpp" />
     <ClCompile Include="SinSal.cpp" />
+    <ClCompile Include="SistemaRestaurante.cpp" />
     <ClCompile Include="TamanoGrande.cpp" />
+    <ClCompile Include="Vista.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

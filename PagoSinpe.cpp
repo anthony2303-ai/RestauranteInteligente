@@ -13,4 +13,5 @@ string PagoSinpe::toString() const {
 	s << "Metodo de pago: Sinpe" << endl;
 	s << "Cantidad de dinero ingresado: " << pago << endl;
 	s << "$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$" << endl;
+	return s.str();
 }

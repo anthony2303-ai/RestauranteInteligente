@@ -1,11 +1,11 @@
 #include <iostream>
-#include "Comida.h"
-#include "Bebida.h"
-#include "ExtraQueso.h"
+#include "Controlador.h"
 
 using namespace std;
 int main() {
-
+	Controlador c;
+	c.menuSupremo(); 
+	
 	/*auto producto = make_shared<Comida>("Hamburguesa", "Una hamburguesa con lechuga", 1000);
 	cout<<producto->toString();
 
