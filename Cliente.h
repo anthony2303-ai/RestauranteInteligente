@@ -9,6 +9,7 @@ private:
 	double id;
 public:
 	Cliente(string nom, double ident);
+	Cliente();
 	~Cliente();
 	string getNombre();
 	double getID();

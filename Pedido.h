@@ -6,6 +6,7 @@
 #include "ExceptionPagoInsuficiente.h"
 #include <vector>
 #include <string>
+
 using namespace std;
 
 class Pedido {
@@ -17,11 +18,15 @@ private:
 	bool pagado;
 public:
 	Pedido(shared_ptr<Cliente> cli, shared_ptr<MetodoPago> metodoP, shared_ptr<IDescuento> desc);
+	Pedido();
 	void alternarPagado();
 	void agregarProducto(shared_ptr<IProducto> producto);
+	void setCliente(shared_ptr<Cliente> cli);
+	void setMetodoPago(shared_ptr<MetodoPago> metodoP);
+	void setDescuento(shared_ptr<IDescuento> desc);
 	double calcularTotal();
 	bool isPagado();
 	string verPedidoCompleto();
-	double pagar(double monto);
+	bool pagar(double monto);
 };
 

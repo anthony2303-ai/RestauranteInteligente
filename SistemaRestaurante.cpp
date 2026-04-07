@@ -13,4 +13,15 @@ string SistemaRestaurante::mostrarPedidos() {
 	return s.str();
 }
 
+void SistemaRestaurante::limpiarVector() {
+	pedidos.clear();
+}
+
+void SistemaRestaurante::guardarPedidosTexto(ostream& os) const {
+	for (auto& p : pedidos) {
+		os << p->verPedidoCompleto() << endl;
+	}
+}
+
+
 

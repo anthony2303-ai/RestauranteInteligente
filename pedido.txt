@@ -1,0 +1,22 @@
+---------Reporte de pedidos---------
+Cliente: <<<<<<INFO CLIENTE>>>>>>>>>>>
+Nombre Cliente: 1
+ID cliente1
+
+Productos:
+- 
+######Postre ######
+Nombre del producto: Torta de melocoton
+Descripcion breve del producto: Una torta fria de melocoton
+
+Precio: 6000
+
+Descuento: Sin descuento 
+Total: 6000
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+Metodo de pago: Efectivo
+Cantidad de dinero ingresado: 6000
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+Pedido pagado.
+
