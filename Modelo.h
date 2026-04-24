@@ -7,11 +7,12 @@ private:
 public:
 	Modelo();
 	void agregarPedido(shared_ptr<Pedido> pedido);
-	string mostrarPedidos();
+	
 	void guardarPedidosTexto(const std::string& ruta);
 	void cargarPedidosTexto(const std::string& ruta);
 
-
+	void guardarBinario(const std::string& ruta);
+	void cargarBinario(const std::string& ruta);
 
 };
 

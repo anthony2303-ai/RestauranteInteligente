@@ -7,8 +7,9 @@ private:
 	vector<shared_ptr<Pedido>> pedidos;
 public:
 	void agregarPedido(shared_ptr<Pedido> pedido);
-	string mostrarPedidos();
 	void limpiarVector();
+	const vector<std::shared_ptr<Pedido>>& getPedidos() const;
 	void guardarPedidosTexto(ostream& os) const;
+	void guardarBinario(ofstream& os) const;
 };
 

@@ -19,6 +19,6 @@ string Cliente::toString() {
 	stringstream s;
 	s << "<<<<<<INFO CLIENTE>>>>>>>>>>>" << endl;
 	s << "Nombre Cliente: " << nombre << endl;
-	s << "ID cliente" << id << endl;
+	s << "    ID cliente: " << id << endl;
 	return s.str();
 }

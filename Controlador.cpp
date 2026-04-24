@@ -261,7 +261,7 @@ void Controlador::menuSupremo() {
 					else {
 						throw ExceptionPedidoVacio();
 					}
-					
+					pedido->setTotal();
 					cout << pedido->verPedidoCompleto();
 					cout << "¿Desea agregar otro producto? (1 para si, cualquier otro numero para no)" << endl;
 					cin >> opcion;
@@ -295,14 +295,17 @@ void Controlador::menuSupremo() {
 				cout << "Ingrese la ruta del archivo donde se guardaran los pedidos: " << endl;
 				cin >> rutaArchivo;
 				verificarCin();
+				m.guardarBinario(rutaArchivo);
 				rutaArchivo = rutaArchivo + ".txt";
 				m.guardarPedidosTexto(rutaArchivo);
 				cout << "Pedidos guardados exitosamente en " << rutaArchivo << endl;
+				system("pause");
 				break;
 			case 3:
 				cout << "Ingrese la ruta del archivo desde donde se cargaran los pedidos: " << endl;
 				cin >> rutaArchivo;
 				verificarCin();
+				m.cargarBinario(rutaArchivo);
 				rutaArchivo = rutaArchivo + ".txt";
 				m.cargarPedidosTexto(rutaArchivo);
 				cout << "Pedidos cargados exitosamente desde " << rutaArchivo << endl;

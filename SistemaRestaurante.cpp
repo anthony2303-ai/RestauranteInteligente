@@ -4,24 +4,14 @@ void SistemaRestaurante::agregarPedido(shared_ptr<Pedido> pedido) {
 	pedidos.push_back(pedido);
 }
 
-string SistemaRestaurante::mostrarPedidos() {
-	stringstream s;
-
-	for (auto& p : pedidos) {
-		s<<p->verPedidoCompleto();
-	}
-	return s.str();
+const vector<std::shared_ptr<Pedido>>& SistemaRestaurante::getPedidos() const {
+	return pedidos;
 }
 
 void SistemaRestaurante::limpiarVector() {
 	pedidos.clear();
 }
 
-void SistemaRestaurante::guardarPedidosTexto(ostream& os) const {
-	for (auto& p : pedidos) {
-		os << p->verPedidoCompleto() << endl;
-	}
-}
 
 
 

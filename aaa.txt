@@ -1,7 +1,7 @@
 ---------Reporte de pedidos---------
 Cliente: <<<<<<INFO CLIENTE>>>>>>>>>>>
 Nombre Cliente: 1
-ID cliente1
+    ID cliente: 1
 
 Productos:
 - 
@@ -10,13 +10,9 @@ Nombre del producto: Torta de melocoton
 Descripcion breve del producto: Una torta fria de melocoton
 
 Precio: 6000
+Extras/Observaciones:  -Tamaño Grande- 
+Precio Total: 7500
 
 Descuento: Sin descuento 
-Total: 6000
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
-Metodo de pago: Efectivo
-Cantidad de dinero ingresado: 6000
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
-
+Total: 7500
 Pedido pagado.
-
