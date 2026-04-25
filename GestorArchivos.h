@@ -8,7 +8,7 @@
 #include <functional>
 #include <fstream>
 #include <iostream>
-#include <sstream>
+
 
 class GestorArchivos {
 public:

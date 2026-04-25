@@ -7,15 +7,15 @@ void Controlador::verificarCin() {
 }
 
 void Controlador::menuSupremo() {
-	
 	bool seguir = true;
 	int opcionMenuInicio = 0;
 	int opcion = 0;
 	double montoPago = 0;
-	string rutaArchivo = "";
-	auto cliente = make_shared<Cliente>();
-	auto pedido = make_shared<Pedido>();
 	do {
+		auto cliente = make_shared<Cliente>();
+		auto pedido = make_shared<Pedido>();
+		string rutaArchivo = "";
+		string rutaBinario = "";
 		string nombreClient = "";
 		double idClient = 0;
 		bool seguirPedido = true;
@@ -227,7 +227,7 @@ void Controlador::menuSupremo() {
 							productoPostre = make_shared<Postre>("Galleta", "Una galleta tipo subway", 800);
 						}
 						else if (opcion == 5) {
-							productoPostre = make_shared<Postre>("Torta de melocoton", "Una torta fria de melocoton", 6000);
+							productoPostre = make_shared<Postre>("Torta de melocoton", "Una torta fria de melocoton tipo Chantilly", 6000);
 						}
 						else {
 							throw ExceptionPedidoVacio();
@@ -295,7 +295,8 @@ void Controlador::menuSupremo() {
 				cout << "Ingrese la ruta del archivo donde se guardaran los pedidos: " << endl;
 				cin >> rutaArchivo;
 				verificarCin();
-				m.guardarBinario(rutaArchivo);
+				rutaBinario = rutaArchivo + ".bin";
+				m.guardarBinario(rutaBinario);
 				rutaArchivo = rutaArchivo + ".txt";
 				m.guardarPedidosTexto(rutaArchivo);
 				cout << "Pedidos guardados exitosamente en " << rutaArchivo << endl;
@@ -305,10 +306,16 @@ void Controlador::menuSupremo() {
 				cout << "Ingrese la ruta del archivo desde donde se cargaran los pedidos: " << endl;
 				cin >> rutaArchivo;
 				verificarCin();
-				m.cargarBinario(rutaArchivo);
+				rutaBinario = rutaArchivo + ".bin";
+				m.cargarBinario(rutaBinario);
+				
 				rutaArchivo = rutaArchivo + ".txt";
 				m.cargarPedidosTexto(rutaArchivo);
 				cout << "Pedidos cargados exitosamente desde " << rutaArchivo << endl;
+				break;
+			case 4:
+				cout << "Gracias por usar el sistema de restaurante. ¡Hasta luego!" << endl;
+				seguir = false;
 				break;
 			}
 

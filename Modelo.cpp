@@ -6,8 +6,6 @@ void Modelo::agregarPedido(shared_ptr<Pedido> pedido) {
 	restaurante->agregarPedido(pedido);
 }
 
-
-
 void Modelo::guardarPedidosTexto(const std::string& ruta) {
 	GestorArchivos::guardarPedidosTexto(*restaurante, ruta);
 }

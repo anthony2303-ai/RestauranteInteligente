@@ -16,10 +16,8 @@ public:
 	string menuAdicionalesComida();
 	string menuAdicionalesBebida();
 	string menuAdicionalesPostre();
+
 	string menuDescuento();
 	string menuPago();
-
-	
-
 };
 

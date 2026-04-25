@@ -9,7 +9,5 @@ public:
 	void agregarPedido(shared_ptr<Pedido> pedido);
 	void limpiarVector();
 	const vector<std::shared_ptr<Pedido>>& getPedidos() const;
-	void guardarPedidosTexto(ostream& os) const;
-	void guardarBinario(ofstream& os) const;
 };
 
